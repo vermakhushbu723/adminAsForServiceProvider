@@ -2,7 +2,7 @@ import { getToken, clearSession } from '../auth/session';
 import { loginUrl } from '../portal';
 
 // Same-origin by default: Vite (dev/preview) and nginx (production) proxy
-// /api to admin-service. Override with VITE_API_BASE_URL if the API ever
+// /api to adminde with VITE_API_BASE_URL if the API ever
 // lives on another host.
 const API_BASE = (import.meta.env.VITE_API_BASE_URL || '/api/v1').replace(/\/$/, '');
 
